@@ -1,0 +1,10 @@
+state,term,true_coefficient
+1,(Intercept),1.9459101490553132
+1,Group,0.45
+1,AgeCentered,0.12
+2,(Intercept),2.5649493574615367
+2,Group,-0.35
+2,AgeCentered,0.0
+3,(Intercept),2.9444389791664403
+3,Group,0.0
+3,AgeCentered,-0.1
